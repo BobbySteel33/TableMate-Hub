@@ -1,0 +1,22 @@
+# Dependencies
+node_modules
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# OS & editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs & local screenshots
+*.log
+npm-debug.log*
+Screenshot*.png
+
+# Environment / secrets
+.env
+.env.*
